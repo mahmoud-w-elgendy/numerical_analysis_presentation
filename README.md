@@ -11,10 +11,10 @@ The methods included are:
 This was made by:
 - Abd Al-Rahman Mohamed Al-Talhawy
 - Ahmed Mahmoud Qotp
-- Demas George Sobhy 
+- [Demas George Sobhy](https://github.com/Demas-George) 
 - Eyad Reda Al-Sayed
 - Khaled Mohamed Nasr
 - Mahmoud Waleed Elgendy
 - Mohamed Adel Abd Al-Salam
 - Mohamed Hamed Abd Al-Hady
-- Mohamed Sameh Atia
+- [Mohamed Sameh Atia](https://github.com/MohamedSameh3)
